@@ -1,0 +1,1 @@
+Se prevé un HUD claro con indicador de estado por rueda (color/icono) que permita entender el desgaste sin depender de un tutorial extenso. Los controles serán reconfigurables desde el menú de opciones desde el primer momento, para evitar tener que retrabajar esta parte al final del desarrollo.
