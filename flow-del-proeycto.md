@@ -1,4 +1,4 @@
-flowchart LR 
+# flowchart LR 
   A[Menú principal] --> B[Selección de circuito] 
   B --> Q[Clasificación] 
   Q --> C[Carrera] 
