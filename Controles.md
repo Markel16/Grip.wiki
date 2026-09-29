@@ -1,3 +1,5 @@
+# Controles
+
 Accion                 teclado        mando
 Acelerar                  w            gatillo izquierdo
 Frenar                    s            gatillo izquierdo
