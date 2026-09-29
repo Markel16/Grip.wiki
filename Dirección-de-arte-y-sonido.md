@@ -1,0 +1,2 @@
+# Estilo y sondio
+un estilo visual arcade estilizado, sin buscar realismo, para reducir el coste de producción de assets y mantener el foco en el sistema jugable. El audio del motor y de los neumáticos (chirrido progresivo según desgaste) se plantea como el canal principal de feedback.
