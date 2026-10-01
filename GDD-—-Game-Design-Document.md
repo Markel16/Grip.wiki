@@ -34,6 +34,15 @@ Pública de Pirelli sobre compuestos de neumático en F1 (comunicados técnicos 
 
 GRIP es un juego de carreras arcade en el que el desgaste y la temperatura de cada neumático se simulan de forma independiente y condicionan en tiempo real el agarre y el manejo del vehículo. El jugador completa vueltas de un circuito único gestionando su ritmo de conducción para equilibrar velocidad y conservación del neumático, en sesiones de 5-10 minutos.
 
+# Flow del proyecto
+## flowchart LR 
+  A[Menú principal] --> B[Selección de circuito] 
+  B --> Q[Clasificación] 
+  Q --> C[Carrera] 
+  C -->|Vuelta completada| C 
+  C -->|Carrera terminada| D[Resultados y resumen de desgaste] 
+  D --> A 
+
 # Pilares del proyecto
 
 ## Consecuencia física.
