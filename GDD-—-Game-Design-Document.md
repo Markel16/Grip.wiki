@@ -59,7 +59,7 @@ Diseñar un HUD claro con indicador de estado por rueda (color/icono) que permit
 desgaste sin depender de un tutorial extenso. Los controles serán reconfigurables desde el
 menú de opciones desde el primer momento, para evitar tener que retrabajar esta parte al final
 del desarrollo.
-## Accesibilidad ampliada
+# Accesibilidad ampliada
 * Modo de asistencia opcional (frenada asistida, línea de trazada sugerida) activable
 desde el menú, pensado para jugadores menos habituados al género sin alterar el sistema
 de neumáticos en sí.
