@@ -90,7 +90,7 @@ de neumáticos en sí.
 * Indicadores de estado del neumático con codificación adicional a color(iconografía/patrones) para no depender únicamente del código de color en el HUD.
 * Remapeo completo de controles y soporte de mando y teclado desde el primer momento (ya cubierto en la sección de Controles).
 
-# Objetivo de usuarion
+# Objetivo de usuario
 El objetivo del jugador es completar la carrera en el mejor tiempo posible sin que el desgaste de
 los neumáticos llegue a comprometer el control del vehículo antes de cruzar la meta. La
 condición de derrota implícita es perder el control del coche por exceso de desgaste en un
