@@ -124,7 +124,7 @@ Se prevé un estilo visual arcade, sin buscar realismo, para reducir el coste de
 * Objetivos: convertir la gestión del desgaste en una decisión estratégica real en lugar de solo un factor a minimizar, reforzando la consecuencia física.
 * Reglas: detenerse en la zona de pit y mantener el vehículo dentro de ella un tiempo mínimo son los verbos/condiciones que activan el reinicio de desgaste.
 
-# Sistema de puntación y desgaste
+# Sistema de puntuación y desgaste
 
 ## Descripción general: 
 al finalizar la carrera se muestra un resumen con tiempo total, desgaste final por rueda y una puntuación que combina ambos factores (no solo velocidad pura).
