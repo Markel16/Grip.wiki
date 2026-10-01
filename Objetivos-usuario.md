@@ -1,2 +1,0 @@
-# Objetivo
-El objetivo del jugador es completar la carrera en el mejor tiempo posible sin que el desgaste de los neumáticos llegue a comprometer el control del vehículo antes de cruzar la meta. La condición de derrota implícita es perder el control del coche por exceso de desgaste en un punto crítico del circuito. 
