@@ -89,8 +89,11 @@ proporcional a la intensidad de frenada y aceleración bruscas; penaliza frenada
 ## Desgaste por superficie 
 multiplicador según el tipo de terreno (asfalto liso, zona de piano, gravilla lateral), aplicado sobre los dos factores anteriores.
 A partir de 70 de desgaste el neumático entra en "zona de riesgo": el agarre cae de forma no lineal (más pronunciada cerca de 100) para que el jugador note un punto de inflexión claro y no solo una degradación gradual imperceptible.
-# Objetivo de usuarios
 
+# Curva de aprendizaje y ritmo de sesión
+La primera vuelta se diseña como vuelta de aprendizaje (sin rival activo) para que el jugador entienda el circuito. A partir de la segunda vuelta se activa la IA rival y el desgaste acumulado empieza a ser relevante para el resultado final. Una sesión completa (3 vueltas) está pensada para durar entre 5 y 8 minutos.
+
+# Objetivo de usuarios
 El objetivo del jugador es completar la carrera en el mejor tiempo posible sin que el desgaste de los neumáticos llegue a comprometer el control del vehículo antes de cruzar la meta. La condición de derrota implícita es perder el control del coche por exceso de desgaste en un punto crítico del circuito. 
 
 # Sistema de pit stop y cambio de neumaticos
