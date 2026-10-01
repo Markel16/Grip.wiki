@@ -54,6 +54,8 @@ GRIP es un juego de carreras arcade en el que el desgaste y la temperatura de ca
 
 * Reglas: acelerar, frenar y girar son los verbos principales que generan desgaste; el objeto principal es el propio vehículo con sus cuatro ruedas como sub-entidades independientes. 
 
+# Tutorialización y accesibilidad
+Diseñar un HUD claro con indicador de estado por rueda (color/icono) que permita entender el desgaste sin depender de un tutorial extenso. Los controles serán reconfigurables desde el menú de opciones desde el primer momento, para evitar tener que retrabajar esta parte al final del desarrollo.
 ## Fricción dinámica 
 
 Descripción general: el coeficiente de fricción de cada neumático varía según su temperatura (curva de calentamiento y enfriamiento) y según la superficie del circuito sobre la que se encuentra. 
