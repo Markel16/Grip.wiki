@@ -40,9 +40,8 @@ la opción que permita terminar y pulir el sistema de neumáticos.
 principal es el propio vehículo con sus cuatro ruedas como sub-entidades independientes.
 ## Fricción dinámica
 * Descripción general: el coeficiente de fricción de cada neumático varía según su temperatura (curva de calentamiento y enfriamiento) y según la superficie del circuito sobrela que se encuentra.
-* Objetivos: reforzar la legibilidad física del pilotaje, haciendo que el coche “se sienta”
-distinto según el estado del neumático.
-* Reglas: no introduce verbos nuevos, pero modula el resultado de acelerar/girar/frenar según el estado interno del sistema de desgaste.
+* Objetivos: reforzar la legibilidad física del pilotaje, haciendo que el coche “se sienta” distinto según el estado del neumático.
+* Reglas: no introduce verbos nuevos, pero el resultado de acelerar/girar/frenar según el estado interno del sistema de desgaste.
 ## IA rival (sistema de apoyo)
 * Descripción general: rival controlado por IA que sigue una ruta de waypoints por el circuito,con una velocidad objetivo ajustada de forma sencilla.
 * Objetivos: dar un punto de referencia y tensión competitiva sin desviar esfuerzo del
