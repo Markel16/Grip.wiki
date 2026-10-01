@@ -46,7 +46,7 @@ GRIP es un juego de carreras arcade en el que el desgaste y la temperatura de ca
  Se prioriza un sistema pulido sobre contenido extenso; ante cualquier duda de alcance, se elige la opción que permita terminar y pulir el sistema de neumáticos. 
 
 # Features y sistemas
-# Sistema de desgaste de neumáticos 
+## Sistema de desgaste de neumáticos 
 
 * Descripción general: cada una de las cuatro ruedas mantiene un valor de desgaste independiente que aumenta según la fuerza lateral y longitudinal aplicada sobre ella. 
 
@@ -54,7 +54,7 @@ GRIP es un juego de carreras arcade en el que el desgaste y la temperatura de ca
 
 * Reglas: acelerar, frenar y girar son los verbos principales que generan desgaste; el objeto principal es el propio vehículo con sus cuatro ruedas como sub-entidades independientes. 
 
-# Fricción dinámica 
+## Fricción dinámica 
 
 Descripción general: el coeficiente de fricción de cada neumático varía según su temperatura (curva de calentamiento y enfriamiento) y según la superficie del circuito sobre la que se encuentra. 
 
@@ -70,7 +70,7 @@ Descripción general: el coeficiente de fricción de cada neumático varía seg�
 
 * Reglas: no se le aplica el mismo nivel de simulación de neumáticos que al jugador; su dificultad se resuelve ajustando su velocidad máxima por waypoint. 
 
-# Clasificación previa a la carrera 
+## Clasificación previa a la carrera 
 
 * Descripción general: antes de la carrera, jugador e IA rival completan una vuelta de clasificación cuyo resultado determina la posición de salida de cada uno en la parrilla. 
 
