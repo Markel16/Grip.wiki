@@ -5,7 +5,7 @@ Pública de Pirelli sobre compuestos de neumático en F1 (comunicados técnicos 
 # Riesgo de scope adicional.
  El mayor riesgo de alcance no es técnico sino de diseño: que un sistema de neumáticos demasiado punitivo frustre al jugador en lugar de darle una capa de profundidad. Se prevé mitigarlo con al menos una sesión de playtesting informal a mitad de desarrollo, antes de pulir el resto de sistemas. 
 
-#Overview 
+# Overview 
 
 GRIP es un juego de carreras arcade en el que el desgaste y la temperatura de cada neumático se simulan de forma independiente y condicionan en tiempo real el agarre y el manejo del vehículo. El jugador completa vueltas de un circuito único gestionando su ritmo de conducción para equilibrar velocidad y conservación del neumático, en sesiones de 5-10 minutos.
 
