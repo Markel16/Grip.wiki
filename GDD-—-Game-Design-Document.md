@@ -62,7 +62,7 @@ Descripción general: el coeficiente de fricción de cada neumático varía seg�
 
 * Reglas: no introduce verbos nuevos, pero modula el resultado de acelerar/girar/frenar según el estado interno del sistema de desgaste. 
 
-# IA rival (sistema de apoyo) 
+## IA rival (sistema de apoyo) 
 
 * Descripción general: rival controlado por IA que sigue una ruta de waypoints por el circuito, con una velocidad objetivo ajustada de forma sencilla. 
 
