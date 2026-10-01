@@ -87,3 +87,6 @@ proporcional a la intensidad de frenada y aceleración bruscas; penaliza frenada
 ## Desgaste por superficie 
 multiplicador según el tipo de terreno (asfalto liso, zona de piano, gravilla lateral), aplicado sobre los dos factores anteriores.
 A partir de 70 de desgaste el neumático entra en "zona de riesgo": el agarre cae de forma no lineal (más pronunciada cerca de 100) para que el jugador note un punto de inflexión claro y no solo una degradación gradual imperceptible.
+# Objetivo de usuarios
+## Objetivo
+El objetivo del jugador es completar la carrera en el mejor tiempo posible sin que el desgaste de los neumáticos llegue a comprometer el control del vehículo antes de cruzar la meta. La condición de derrota implícita es perder el control del coche por exceso de desgaste en un punto crítico del circuito. 
