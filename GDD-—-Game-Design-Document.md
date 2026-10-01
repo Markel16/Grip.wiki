@@ -77,3 +77,13 @@ Descripción general: el coeficiente de fricción de cada neumático varía seg�
 * Objetivos: reforzar el pilar de consecuencia física extendiéndolo a una fase previa a la carrera (una vuelta de clasificación mal gestionada, con más desgaste innecesario, deja al jugador en peor posición de salida) y dar sentido narrativo a la posición inicial en parrilla, en lugar de que sea siempre fija. 
 
 * Reglas: reutiliza los mismos verbos de conducción que la carrera (acelerar, frenar, girar); no introduce verbos nuevos. El tiempo de la IA en su vuelta de clasificación se resuelve como un valor calculado (tiempo base del circuito con variación aleatoria acotada), sin necesidad de que la IA "conduzca" visiblemente esa vuelta, lo que mantiene el coste de implementación bajo. 
+# Modelo de desgaste
+## Desgaste(diseño)
+El desgaste de cada rueda se modela como un valor entre 0 (neumático nuevo) y 100 (neumático agotado), que crece según tres factores combinados:
+## Desgaste por fuerza lateral: 
+proporcional a la intensidad del giro y a la velocidad en el momento del giro; penaliza trazadas agresivas en curva.
+##  Desgaste por fuerza longitudinal: 
+proporcional a la intensidad de frenada y aceleración bruscas; penaliza frenadas tardías y salidas de curva forzadas.
+## Desgaste por superficie: 
+multiplicador según el tipo de terreno (asfalto liso, zona de piano, gravilla lateral), aplicado sobre los dos factores anteriores.
+A partir de 70 de desgaste el neumático entra en "zona de riesgo": el agarre cae de forma no lineal (más pronunciada cerca de 100) para que el jugador note un punto de inflexión claro y no solo una degradación gradual imperceptible.
