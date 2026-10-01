@@ -1,9 +1,9 @@
 # 1. Objetivos técnicos.
  Simular fricción por rueda en tiempo real de forma desacoplada del motor de físicas base de Unreal Engine 5, manteniendo 60 FPS estables con las cuatro ruedas calculando desgaste y temperatura cada frame.
 # 2. Riesgos técnicos.
- El sistema propio de fricción puede entrar en conflicto con el Chaos Vehicle System de UE5 si se sobrescriben sus valores internos sin control; se prevé mitigar esto exponiendo el desgaste como un multiplicador externo sobre la fricción base del sistema, en lugar de sustituir su cálculo interno. Existe también riesgo de coste de rendimiento si el cálculo de desgaste se realiza en Blueprint; se prevé resolverlo implementando el núcleo del sistema en C++.
+ El sistema propio de fricción puede entrar en conflicto con el Chaos Vehicle System de UE5 si se sobrescriben sus valores; se prevé mitigar esto exponiendo el desgaste como un multiplicador externo sobre la fricción base del sistema, en lugar de sustituir su cálculo interno.
 # 3. Guías de estilo.
- El código se escribe en C++ para los sistemas core (desgaste, fricción) y en Blueprint para HUD y prototipado de niveles. Nomenclatura según convención UE5 (PascalCase para clases, bPrefijo para booleanos). Toda variable expuesta a Blueprint incluye comentario descriptivo.
+ El código se escribe en C++ (desgaste, fricción) y en Blueprint para HUD y prototipado de niveles.
 # 4. Librerías externas.
  Chaos Vehicle Plugin (incluido en UE5), utilizado como base física del vehículo sobre la que se apoya el sistema de neumáticos.
 # 5. Organización de código (UML).
