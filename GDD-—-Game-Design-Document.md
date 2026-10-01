@@ -105,6 +105,14 @@ convertir la gestión del desgaste en una decisión estratégica real (¿merece 
 ## Reglas: 
 detenerse en la zona de pit y mantener el vehículo dentro de ella un tiempo mínimo son los verbos/condiciones que activan el reinicio de desgaste.
 
+# Accesbilidad ampliada
+## Modo de asistencia opcional
+(frenada asistida, línea de trazada sugerida) activable desde el menú, pensado para jugadores menos habituados al género sin alterar el sistema de neumáticos en sí.
+## Indicadores
+ de estado del neumático con codificación adicional a color (iconografía/patrones) para no depender únicamente del código de color en el HUD.
+## Remapeo
+ completo de controles y soporte de mando y teclado desde el primer momento (ya cubierto en la sección de Controles).
+
 # Sistema de puntuación y repeticiones
 ## Descripción general
 al finalizar la carrera se muestra un resumen con tiempo total, desgaste final por rueda y una puntuación que combina ambos factores (no solo velocidad pura).
