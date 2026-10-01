@@ -100,7 +100,7 @@ multiplicador según el tipo de terreno (asfalto liso, zona de piano, gravilla l
 A partir de 70 de desgaste el neumático entra en "zona de riesgo": el agarre cae de forma no lineal (más pronunciada cerca de 100) para que el jugador note un punto de inflexión claro y no solo una degradación gradual imperceptible.
 
 # Dirección de arte y sonido
-## un estilo visual arcade estilizado, sin buscar realismo, para reducir el coste de producción de assets y mantener el foco en el sistema jugable. El audio del motor y de los neumáticos (chirrido progresivo según desgaste) se plantea como el canal principal de feedback.
+un estilo visual arcade estilizado, sin buscar realismo, para reducir el coste de producción de assets y mantener el foco en el sistema jugable. El audio del motor y de los neumáticos (chirrido progresivo según desgaste) se plantea como el canal principal de feedback.
 
 # Curva de aprendizaje y ritmo de sesión
 La primera vuelta se diseña como vuelta de aprendizaje (sin rival activo) para que el jugador entienda el circuito. A partir de la segunda vuelta se activa la IA rival y el desgaste acumulado empieza a ser relevante para el resultado final. Una sesión completa (3 vueltas) está pensada para durar entre 5 y 8 minutos.
