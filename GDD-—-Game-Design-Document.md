@@ -90,3 +90,12 @@ A partir de 70 de desgaste el neumático entra en "zona de riesgo": el agarre ca
 # Objetivo de usuarios
 
 El objetivo del jugador es completar la carrera en el mejor tiempo posible sin que el desgaste de los neumáticos llegue a comprometer el control del vehículo antes de cruzar la meta. La condición de derrota implícita es perder el control del coche por exceso de desgaste en un punto crítico del circuito. 
+
+# Sistema de pit stop y cambio de neumaticos
+
+## Descripción general: 
+zona específica del circuito donde el jugador puede detenerse a cambiar los cuatro neumáticos, reiniciando su desgaste a cambio de tiempo perdido.
+## Objetivos:
+convertir la gestión del desgaste en una decisión estratégica real (¿merece la pena parar?) en lugar de solo un factor a minimizar, reforzando el pilar de consecuencia física.
+## Reglas: 
+detenerse en la zona de pit y mantener el vehículo dentro de ella un tiempo mínimo son los verbos/condiciones que activan el reinicio de desgaste.
