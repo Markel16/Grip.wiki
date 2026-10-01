@@ -1,2 +1,0 @@
-# Curva de dificultad y ritmo de sesión
-La primera vuelta se diseña como vuelta de aprendizaje (sin rival activo) para que el jugador entienda el circuito. A partir de la segunda vuelta se activa la IA rival y el desgaste acumulado empieza a ser relevante para el resultado final. Una sesión completa (3 vueltas) está pensada para durar entre 5 y 8 minutos.
